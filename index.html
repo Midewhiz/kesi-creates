@@ -42,6 +42,9 @@
     <link rel="apple-touch-icon-precomposed" href="asset/images/logo/favicon.png">
 
     <link rel="stylesheet" href="asset/css/motion-cards.css">
+    <link rel="stylesheet" href="asset/css/ui-project-cards.css">
+    <link rel="stylesheet" href="asset/css/selected-work-original.css">
+    <link rel="stylesheet" href="asset/css/selected-work-orbit.css">
 </head>
 
 <body class="counter-scroll">
@@ -305,11 +308,12 @@
             <!-- wrapper-content -->
             <div class="wrapper-content relative overflow-hidden">
                 <!-- section-selected-works -->
-                <section class="section-selected-works" id="works">
+                <section class="section-selected-works" id="works" aria-labelledby="studioTitle">
                     <div class="tf-container">
                         <div class="row">
                             <div class="offset-xxl-5 col-xxl-7 offset-xl-4 col-xl-7 offset-lg-2 col-lg-8">
-                                <div class="banner-slider">
+                                <h2 id="studioTitle" class="visually-hidden">Selected Work</h2>
+                                <div class="banner-slider" aria-hidden="true">
                                     <div class="text-container scroll-banners effect-right">
                                         <span class="banner-text text-display-2 fw-medium">Selected Work</span>
                                         <span class="banner-img"><span class="dot-circle"></span></span>
@@ -325,34 +329,31 @@
                                         <span class="banner-img"><span class="dot-circle"></span></span>
                                     </div>
                                 </div>
+                                <div class="studio-board">
+                                    <div class="studio-board-body">
                                 <div class="works-filter-wrap">
                                     <div class="works-tabs" role="tablist" aria-label="Filter selected works">
-                                        <button class="works-tab-btn text-body-2" type="button" data-work-filter="all" role="tab" aria-selected="false">All</button>
-                                        <button class="works-tab-btn text-body-2 active" type="button" data-work-filter="brand-identity" role="tab" aria-selected="true">Brand Identity Design</button>
+                                        <button class="works-tab-btn text-body-2 active" type="button" data-work-filter="all" role="tab" aria-selected="true">All</button>
+                                        <button class="works-tab-btn text-body-2" type="button" data-work-filter="brand-identity" role="tab" aria-selected="false">Brand Identity Design</button>
+                                        <button class="works-tab-btn text-body-2" type="button" data-work-filter="ui-ux" role="tab" aria-selected="false">UI/UX Design</button>
                                         <button class="works-tab-btn text-body-2" type="button" data-work-filter="motion-graphics" role="tab" aria-selected="false">Motion Graphics</button>
                                         <button class="works-tab-btn text-body-2" type="button" data-work-filter="social-media-designs" role="tab" aria-selected="false">Social Media Designs</button>
                                         <button class="works-tab-btn text-body-2" type="button" data-work-filter="flyer-designs" role="tab" aria-selected="false">Flyer Designs</button>
                                         <button class="works-tab-btn text-body-2" type="button" data-work-filter="web-design" role="tab" aria-selected="false">Web Design</button>
                                     </div>
                                 </div>
-                                <div class="works-wrap" id="worksWrap" data-all-limit="5">
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="motion-graphics">
-                                        <a class="image" href="liners-motion.html" aria-label="Watch Liners motion graphics project">
-                                            <img class="lazyload" src="asset/images/portfolio/liners-motion/poster.webp" data-src="asset/images/portfolio/liners-motion/poster.webp" srcset="asset/images/portfolio/liners-motion/poster-768.webp 768w, asset/images/portfolio/liners-motion/poster.webp 1280w" sizes="(max-width:767px) 100vw, 70vw" width="1280" height="720" alt="Liners motion graphics film preview">
-                                            <video class="motion-card-video" data-motion-preview data-desktop-src="asset/video/liners/film-desktop.mp4" data-mobile-src="asset/video/liners/film-mobile.mp4" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
-                                            <span class="motion-card-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17L21 12 6 3.5Z"/></svg>00:29</span>
-                                        </a>
-                                        <div class="content"><div class="infor"><div class="sub-heading sub">Motion Graphics</div><h3 class="title"><a href="liners-motion.html">Liners — What is Liners?</a></h3><a href="liners-motion.html" class="link date text-body-2 type-tags">Brand Introduction &amp; Motion Design</a></div><a href="liners-motion.html" class="btn-links" aria-label="View Liners motion graphics project"><i class="icon icon-arrow-top-right"></i></a></div>
+                                <div class="studio-view-switch">
+                                    <div class="studio-view-options" role="group" aria-label="Project presentation">
+                                        <button type="button" data-work-view="orbit" aria-pressed="true">3D view</button>
+                                        <button type="button" data-work-view="grid" aria-pressed="false">Grid view</button>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="motion-graphics">
-                                        <a class="image" href="sprinnng-motion.html" aria-label="Watch Sprinnng motion graphics project">
-                                            <img class="lazyload" src="asset/images/portfolio/sprinnng-motion/poster.webp" data-src="asset/images/portfolio/sprinnng-motion/poster.webp" srcset="asset/images/portfolio/sprinnng-motion/poster-768.webp 768w, asset/images/portfolio/sprinnng-motion/poster.webp 1280w" sizes="(max-width:767px) 100vw, 70vw" width="1280" height="720" alt="Sprinnng motion graphics film preview">
-                                            <video class="motion-card-video" data-motion-preview data-desktop-src="asset/video/sprinnng/hero-desktop.mp4" data-mobile-src="asset/video/sprinnng/hero-mobile.mp4" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
-                                            <span class="motion-card-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17L21 12 6 3.5Z"/></svg>00:43</span>
-                                        </a>
-                                        <div class="content"><div class="infor"><div class="sub-heading sub">Motion Graphics</div><h3 class="title"><a href="sprinnng-motion.html">Sprinnng — Learning, in motion</a></h3><a href="sprinnng-motion.html" class="link date text-body-2 type-tags">Brand Introduction &amp; Motion Design</a></div><a href="sprinnng-motion.html" class="btn-links" aria-label="View Sprinnng motion graphics project"><i class="icon icon-arrow-top-right"></i></a></div>
-                                    </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="brand-identity">
+                                    <span class="studio-view-hint" id="studioWorkCount" role="status" aria-live="polite">07 of 14 projects</span>
+                                </div>
+                                <div class="studio-runway" data-work-runway>
+                                    <div class="studio-orbit-stage" data-work-stage tabindex="-1" role="region" aria-label="Selected projects. Use the previous and next buttons or left and right arrow keys to explore.">
+                                <!-- Curated mix: lead with branding, then represent every available discipline. -->
+                                <div class="works-wrap" id="worksWrap" data-all-limit="7">
+                                    <div class="works-item is-featured" data-work-category="brand-identity">
                                         <a class="image" href="paymainly.html" aria-label="Explore the Paymainly brand identity case study">
                                             <img class="lazyload" src="asset/images/portfolio/paymainly/app.webp" data-src="asset/images/portfolio/paymainly/app.webp" alt="Paymainly blue app icon and P symbol on a smartphone brand presentation">
                                         </a>
@@ -365,7 +366,13 @@
                                             <a href="paymainly.html" class="btn-links" aria-label="View Paymainly case study"><i class="icon icon-arrow-top-right"></i></a>
                                         </div>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="brand-identity">
+                                    <div class="works-item" data-work-category="ui-ux">
+                                        <a class="image" href="mainleey.html" aria-label="Explore the Mainleey UI/UX design project">
+                                            <img class="lazyload" src="asset/images/portfolio/mainleey/cover.webp" data-src="asset/images/portfolio/mainleey/cover.webp" srcset="asset/images/portfolio/mainleey/cover-600.webp 600w, asset/images/portfolio/mainleey/cover.webp 1200w" sizes="(max-width:767px) calc(100vw - 30px), 60vw" alt="Mainleey mobile loyalty app dashboard and reward goal interfaces in purple and yellow">
+                                        </a>
+                                        <div class="content"><div class="infor"><div class="sub-heading sub">UI/UX Design</div><h3 class="title"><a href="mainleey.html">Mainleey — A Little More Rewarding</a></h3><a href="mainleey.html" class="link date text-body-2 type-tags">Mobile Loyalty &amp; Rewards Experience</a></div><a href="mainleey.html" class="btn-links" aria-label="View Mainleey UI/UX project"><i class="icon icon-arrow-top-right"></i></a></div>
+                                    </div>
+                                    <div class="works-item" data-work-category="brand-identity">
                                         <a class="image" href="betadrama.html" aria-label="Explore the BetaDrama brand identity case study">
                                             <img class="lazyload" src="asset/images/portfolio/betadrama/hero.webp" data-src="asset/images/portfolio/betadrama/hero.webp" alt="BetaDrama white script wordmark on vivid orange">
                                         </a>
@@ -378,7 +385,15 @@
                                             <a href="betadrama.html" class="btn-links" aria-label="View BetaDrama case study"><i class="icon icon-arrow-top-right"></i></a>
                                         </div>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="brand-identity">
+                                    <div class="works-item" data-work-category="motion-graphics">
+                                        <a class="image" href="liners-motion.html" aria-label="Watch Liners motion graphics project">
+                                            <img class="lazyload" src="asset/images/portfolio/liners-motion/poster.webp" data-src="asset/images/portfolio/liners-motion/poster.webp" srcset="asset/images/portfolio/liners-motion/poster-768.webp 768w, asset/images/portfolio/liners-motion/poster.webp 1280w" sizes="(max-width:767px) 100vw, 70vw" width="1280" height="720" alt="Liners motion graphics film preview">
+                                            <video class="motion-card-video" data-motion-preview data-desktop-src="asset/video/liners/film-desktop.mp4" data-mobile-src="asset/video/liners/film-mobile.mp4" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+                                            <span class="motion-card-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17L21 12 6 3.5Z"/></svg>00:29</span>
+                                        </a>
+                                        <div class="content"><div class="infor"><div class="sub-heading sub">Motion Graphics</div><h3 class="title"><a href="liners-motion.html">Liners — What is Liners?</a></h3><a href="liners-motion.html" class="link date text-body-2 type-tags">Brand Introduction &amp; Motion Design</a></div><a href="liners-motion.html" class="btn-links" aria-label="View Liners motion graphics project"><i class="icon icon-arrow-top-right"></i></a></div>
+                                    </div>
+                                    <div class="works-item" data-work-category="brand-identity">
                                         <a class="image" href="sprinnng.html" aria-label="Explore the Sprinnng brand identity case study">
                                             <img class="lazyload" src="asset/images/portfolio/sprinnng/showcase-cover.webp" data-src="asset/images/portfolio/sprinnng/showcase-cover.webp" alt="Sprinnng brand identity concept with dimensional lime signage in a contemporary learning studio">
                                         </a>
@@ -391,41 +406,7 @@
                                             <a href="sprinnng.html" class="btn-links" aria-label="View Sprinnng case study"><i class="icon icon-arrow-top-right"></i></a>
                                         </div>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="brand-identity">
-                                        <a class="image" href="techwriteable-logo.html" aria-label="Open Techwriteable logo reveal">
-                                            <img class="lazyload" src="asset/images/portfolio/techwriteable-logo/techwriteable_logo.png" data-src="asset/images/portfolio/techwriteable-logo/techwriteable_logo.png" alt="Techwriteable logo reveal preview">
-                                        </a>
-                                        <div class="content">
-                                            <div class="infor">
-                                                <div class="sub-heading sub">Brand Identity</div>
-                                                <h3 class="title">
-                                                    <a href="techwriteable-logo.html">Techwriteable Logo Reveal</a>
-                                                </h3>
-                                                <a href="techwriteable-logo.html" class="link date text-body-2 type-tags">Logo System &amp; Digital Applications</a>
-                                            </div>
-                                            <a href="techwriteable-logo.html" class="btn-links">
-                                                <i class="icon icon-arrow-top-right"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="brand-identity">
-                                        <a class="image" href="creavup-logo.html" aria-label="Open Creavup logo reveal">
-                                            <img class="lazyload" src="asset/images/portfolio/creavup-logo/creavupbanner.jpg" data-src="asset/images/portfolio/creavup-logo/creavupbanner.jpg" alt="Creavup logo reveal preview">
-                                        </a>
-                                        <div class="content">
-                                            <div class="infor">
-                                                <div class="sub-heading sub">Brand Identity</div>
-                                                <h3 class="title">
-                                                    <a href="creavup-logo.html">Creavup Logo Reveal</a>
-                                                </h3>
-                                                <a href="creavup-logo.html" class="link date text-body-2 type-tags">Visual Identity &amp; Brand Applications</a>
-                                            </div>
-                                            <a href="creavup-logo.html" class="btn-links">
-                                                <i class="icon icon-arrow-top-right"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="social-media-designs">
+                                    <div class="works-item" data-work-category="social-media-designs">
                                         <a class="image" href="techwriteable.html">
                                             <img class="lazyload" data-src="asset/images/section/tw_banner.png" alt="">
                                         </a>
@@ -442,7 +423,69 @@
                                             </a>
                                         </div>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="social-media-designs">
+                                    <div class="works-item" data-work-category="flyer-designs">
+                                        <a class="image studio-flyer-cover" href="random_flyers.html" aria-label="Open the flyer design collection, including Sprinnng campaigns">
+                                            <img src="asset/images/portfolio/flyers/sprinnng/learn-skills-that-pay-600.webp" width="600" height="750" alt="Sprinnng Learn skills that pay flyer" loading="lazy" decoding="async">
+                                            <img src="asset/images/portfolio/flyers/sprinnng/dont-build-your-career-alone-600.webp" width="600" height="750" alt="Sprinnng Don’t build your career alone flyer" loading="lazy" decoding="async">
+                                            <img src="asset/images/portfolio/flyers/sprinnng/learning-is-half-the-job-600.webp" width="600" height="750" alt="Sprinnng Learning is half the job flyer" loading="lazy" decoding="async">
+                                            <img class="studio-flyer-original" src="asset/images/portfolio/flyers/flyer_banner.png" alt="Flyer designs banner" loading="lazy" decoding="async">
+                                        </a>
+                                        <div class="content">
+                                            <div class="infor">
+                                                <div class="sub-heading sub">Flyer Designs</div>
+                                                <h3 class="title">
+                                                    <a href="random_flyers.html">Flyer Designs</a>
+                                                </h3>
+                                                <a href="random_flyers.html" class="link date text-body-2 type-tags">Campaign Visual Collection</a>
+                                            </div>
+                                            <a href="random_flyers.html" class="btn-links">
+                                                <i class="icon icon-arrow-top-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="works-item" data-work-category="brand-identity" hidden>
+                                        <a class="image" href="techwriteable-logo.html" aria-label="Open Techwriteable logo reveal">
+                                            <img class="lazyload" src="asset/images/portfolio/techwriteable-logo/techwriteable_logo.png" data-src="asset/images/portfolio/techwriteable-logo/techwriteable_logo.png" alt="Techwriteable logo reveal preview">
+                                        </a>
+                                        <div class="content">
+                                            <div class="infor">
+                                                <div class="sub-heading sub">Brand Identity</div>
+                                                <h3 class="title">
+                                                    <a href="techwriteable-logo.html">Techwriteable Logo Reveal</a>
+                                                </h3>
+                                                <a href="techwriteable-logo.html" class="link date text-body-2 type-tags">Logo System &amp; Digital Applications</a>
+                                            </div>
+                                            <a href="techwriteable-logo.html" class="btn-links">
+                                                <i class="icon icon-arrow-top-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="works-item" data-work-category="motion-graphics" hidden>
+                                        <a class="image" href="sprinnng-motion.html" aria-label="Watch Sprinnng motion graphics project">
+                                            <img class="lazyload" src="asset/images/portfolio/sprinnng-motion/poster.webp" data-src="asset/images/portfolio/sprinnng-motion/poster.webp" srcset="asset/images/portfolio/sprinnng-motion/poster-768.webp 768w, asset/images/portfolio/sprinnng-motion/poster.webp 1280w" sizes="(max-width:767px) 100vw, 70vw" width="1280" height="720" alt="Sprinnng motion graphics film preview">
+                                            <video class="motion-card-video" data-motion-preview data-desktop-src="asset/video/sprinnng/hero-desktop.mp4" data-mobile-src="asset/video/sprinnng/hero-mobile.mp4" width="1280" height="720" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" disablepictureinpicture></video>
+                                            <span class="motion-card-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17L21 12 6 3.5Z"/></svg>00:43</span>
+                                        </a>
+                                        <div class="content"><div class="infor"><div class="sub-heading sub">Motion Graphics</div><h3 class="title"><a href="sprinnng-motion.html">Sprinnng — Learning, in motion</a></h3><a href="sprinnng-motion.html" class="link date text-body-2 type-tags">Brand Introduction &amp; Motion Design</a></div><a href="sprinnng-motion.html" class="btn-links" aria-label="View Sprinnng motion graphics project"><i class="icon icon-arrow-top-right"></i></a></div>
+                                    </div>
+                                    <div class="works-item" data-work-category="brand-identity" hidden>
+                                        <a class="image" href="creavup-logo.html" aria-label="Open Creavup logo reveal">
+                                            <img class="lazyload" src="asset/images/portfolio/creavup-logo/creavupbanner.jpg" data-src="asset/images/portfolio/creavup-logo/creavupbanner.jpg" alt="Creavup logo reveal preview">
+                                        </a>
+                                        <div class="content">
+                                            <div class="infor">
+                                                <div class="sub-heading sub">Brand Identity</div>
+                                                <h3 class="title">
+                                                    <a href="creavup-logo.html">Creavup Logo Reveal</a>
+                                                </h3>
+                                                <a href="creavup-logo.html" class="link date text-body-2 type-tags">Visual Identity &amp; Brand Applications</a>
+                                            </div>
+                                            <a href="creavup-logo.html" class="btn-links">
+                                                <i class="icon icon-arrow-top-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                    <div class="works-item" data-work-category="social-media-designs" hidden>
                                         <a class="image" href="letsgivefoundation.html">
                                             <img src="asset/images/section/letsgivefoundation_banner.png" data-src="asset/images/section/letsgivefoundation_banner.png" alt="">
                                         </a>
@@ -459,7 +502,7 @@
                                             </a>
                                         </div>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="social-media-designs">
+                                    <div class="works-item" data-work-category="social-media-designs" hidden>
                                         <a class="image" href="julatamo.html">
                                             <img class="lazyload" src="asset/images/portfolio/Julatamo/julatamo_val_Bali.jpg" data-src="asset/images/section/julatamo_banner.png" alt="">
                                         </a>
@@ -476,29 +519,7 @@
                                             </a>
                                         </div>
                                     </div>
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="social-media-designs" hidden>
-                                        <a class="image" href="quantum.html">
-                                            <img class="lazyload" data-src="asset/images/section/quantum_banner.png" alt="">
-                                        </a>
-                                        <div class="content">
-                                            <div class="infor">
-                                                <div class="sub-heading sub">Social Media Flyer Design</div>
-                                                <h3 class="title">
-                                                    <a href="quantum.html">Quantum Real Estate Agency</a>
-                                                </h3>
-                                                <a href="quantum.html" class="link date text-body-2 type-tags">Jun - Sept 2025</a>
-                                            </div>
-                                            <a href="quantum.html" class="btn-links">
-                                                <i class="icon icon-arrow-top-right"></i>
-                                            </a>
-                                        </div>
-                                    </div>
-
-
-
-
-
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="brand-identity" hidden>
+                                    <div class="works-item" data-work-category="brand-identity" hidden>
                                         <a class="image" href="shopwithdora-logo.html" aria-label="Open Shop with Dora logo reveal">
                                             <img class="lazyload" src="asset/images/portfolio/shopwithdora-logo/image01.jpg" data-src="asset/images/portfolio/shopwithdora-logo/image01.jpg" alt="Shop with Dora logo reveal preview">
                                         </a>
@@ -515,29 +536,35 @@
                                             </a>
                                         </div>
                                     </div>
-
-                                    
-                                    <div class="works-item scrolling-effect effectLeft" data-work-category="flyer-designs" hidden>
-                                        <a class="image" href="random_flyers.html" aria-label="Open flyer designs showcase">
-                                            <img class="lazyload" src="asset/images/portfolio/flyers/flyer_banner.png" data-src="asset/images/portfolio/flyers/flyer_banner.png" alt="Flyer designs banner">
+                                    <div class="works-item" data-work-category="social-media-designs" hidden>
+                                        <a class="image" href="quantum.html">
+                                            <img class="lazyload" data-src="asset/images/section/quantum_banner.png" alt="">
                                         </a>
                                         <div class="content">
                                             <div class="infor">
-                                                <div class="sub-heading sub">Flyer Designs</div>
+                                                <div class="sub-heading sub">Social Media Flyer Design</div>
                                                 <h3 class="title">
-                                                    <a href="random_flyers.html">Flyer Designs</a>
+                                                    <a href="quantum.html">Quantum Real Estate Agency</a>
                                                 </h3>
-                                                <a href="random_flyers.html" class="link date text-body-2 type-tags">Campaign Visual Collection</a>
+                                                <a href="quantum.html" class="link date text-body-2 type-tags">Jun - Sept 2025</a>
                                             </div>
-                                            <a href="random_flyers.html" class="btn-links">
+                                            <a href="quantum.html" class="btn-links">
                                                 <i class="icon icon-arrow-top-right"></i>
                                             </a>
                                         </div>
                                     </div>
                                     <p class="works-empty text-body-2" id="worksEmptyState" hidden>No projects in this category yet.</p>
                                 </div>
+                                        <div class="studio-orbit-controls">
+                                            <div class="studio-orbit-position"><span data-orbit-counter role="status" aria-live="polite">01 / 07</span><div class="studio-orbit-progress" aria-hidden="true"><i></i></div></div>
+                                            <div class="studio-orbit-navigation"><span class="studio-orbit-instruction" data-orbit-instruction><span>↓</span> Scroll to explore</span><button class="studio-grid-shortcut" type="button" data-work-view="grid" aria-pressed="false">Grid view ↗</button><div class="studio-orbit-buttons"><button type="button" data-orbit-previous aria-label="Previous project" disabled>←</button><button type="button" data-orbit-next aria-label="Next project">→</button></div></div>
+                                        </div>
+                                    </div>
+                                </div>
                                 <div class="works-more-wrap">
-                                    <button class="works-view-more text-body-2" type="button" id="worksViewMoreBtn">View More</button>
+                                    <button class="works-view-more text-body-2" type="button" id="worksViewMoreBtn" aria-controls="worksWrap" aria-expanded="false">View More</button>
+                                </div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -1354,13 +1381,11 @@
             var viewMoreBtn = document.getElementById("worksViewMoreBtn");
             var emptyState = document.getElementById("worksEmptyState");
             var allLimit = parseInt(worksWrap.getAttribute("data-all-limit"), 10) || 5;
-            var currentFilter = "brand-identity";
+            var currentFilter = "all";
             var expandedFilters = {};
 
             function matchesFilter(item, filter) {
                 var categories = (item.getAttribute("data-work-category") || "").split(/\s+/);
-                // Keep the flyer collection exclusive to its own category.
-                if (categories.indexOf("flyer-designs") !== -1) return filter === "flyer-designs";
                 if (filter === "all") return true;
                 return categories.indexOf(filter) !== -1;
             }
@@ -1375,14 +1400,25 @@
 
                 items.forEach(function (item) {
                     item.hidden = true;
+                    item.classList.remove("is-featured", "is-wide");
                 });
 
                 var isExpanded = expandedFilters[filter] === true;
+                var visibleLimit = filter === "all" ? allLimit : 5;
 
                 matchedItems.forEach(function (item, index) {
-                    var shouldShow = isExpanded || index < allLimit;
+                    var shouldShow = isExpanded || index < visibleLimit;
                     item.hidden = !shouldShow;
                 });
+
+                if (matchedItems.length === 1) matchedItems[0].classList.add("is-wide");
+                if (matchedItems.length && (filter === "all" || filter === "brand-identity")) {
+                    matchedItems[0].classList.add("is-featured");
+                }
+                var studioCount = document.getElementById("studioWorkCount");
+                var shownCount = isExpanded ? matchedItems.length : Math.min(visibleLimit, matchedItems.length);
+                if (studioCount) studioCount.textContent = String(shownCount).padStart(2, "0") + " of " + String(matchedItems.length).padStart(2, "0") + " projects";
+                if (viewMoreBtn) viewMoreBtn.setAttribute("aria-expanded", isExpanded ? "true" : "false");
 
                 if (emptyState) {
                     emptyState.hidden = matchedItems.length !== 0;
@@ -1390,7 +1426,7 @@
                 }
 
                 if (!viewMoreBtn) return;
-                var hasMore = matchedItems.length > allLimit;
+                var hasMore = matchedItems.length > visibleLimit;
                 viewMoreBtn.style.display = hasMore ? "inline-flex" : "none";
                 viewMoreBtn.textContent = isExpanded ? "Show Less" : "View More";
             }
@@ -1422,6 +1458,7 @@
     </script>
     <!-- /Javascript -->
 
+    <script src="asset/js/selected-work-orbit.js" defer></script>
     <script src="asset/js/motion-previews.js" defer></script>
 </body>
 
