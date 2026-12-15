@@ -1,0 +1,15 @@
+# Local tooling and credentials
+.agents/
+.codex/
+.aws/
+.env
+.env.*
+!.env.example
+node_modules/
+tmp/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

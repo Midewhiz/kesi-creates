@@ -1,0 +1,9 @@
+.section-partners .partners-item .partners-logo {
+    display: block;
+    width: 164px;
+    max-width: 76%;
+    height: auto;
+    max-height: 80px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}

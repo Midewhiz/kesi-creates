@@ -6,7 +6,7 @@
     const card = video.closest('.works-item');
     if (!card) return;
     let inView = false;
-    const visible = () => inView && !document.hidden && !card.hidden && card.getClientRects().length > 0;
+    const visible = () => inView && !document.hidden && !card.hidden && card.getAttribute('aria-hidden') !== 'true' && card.getClientRects().length > 0;
     const syncPlayback = () => {
       if (!visible()) {
         video.pause();
@@ -47,6 +47,7 @@
     if (document.readyState === 'complete') beginObserving();
     else window.addEventListener('pageshow',beginObserving,{once:true});
     document.addEventListener('visibilitychange', syncPlayback);
+    document.addEventListener('portfolio:visibilitychange', syncPlayback);
     document.querySelectorAll('[data-work-filter]').forEach(button => {
       button.addEventListener('click', () => requestAnimationFrame(syncPlayback));
     });
