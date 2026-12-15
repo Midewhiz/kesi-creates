@@ -1,0 +1,8 @@
+.section-tech-stack .design-tool-logo {
+    width:140px;
+    height:140px;
+    object-fit:contain;
+}
+.section-tech-stack .design-tool-logo--chatgpt {
+    filter:invert(1);
+}
