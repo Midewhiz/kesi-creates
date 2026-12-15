@@ -1,0 +1,77 @@
+.motion-body { line-height:1.5; }
+.motion-page { background:#080808; }
+.motion-page::before,.motion-page::after { display:none; }
+.sp-container { width:min(1400px,calc(100% - 64px)); margin-inline:auto; }
+.motion-page h1,.motion-page h2,.motion-page p,.motion-page figure,.motion-page dl,.motion-page dd { margin:0; }
+.motion-skip { position:fixed; top:12px; left:12px; z-index:200; padding:12px 18px; background:#fff; color:#000; opacity:0; transform:translateY(-150%); }
+.motion-skip:focus { opacity:1; transform:none; }
+.motion-page a:focus-visible,.motion-page button:focus-visible { outline:2px solid #fb8f10; outline-offset:5px; }
+.motion-intro { display:flex; justify-content:space-between; align-items:end; gap:40px; padding-block:64px 38px; }
+.motion-kicker { color:#aaa; font-size:13px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; }
+.motion-intro h1 { margin-top:14px; font-size:clamp(48px,6.4vw,90px); font-weight:500; letter-spacing:-.045em; line-height:1; }
+.motion-intro h1 span { color:#f3500f; }
+.motion-intro__meta { display:flex; flex-direction:column; gap:7px; flex-shrink:0; text-align:right; color:#aaa; font-size:16px; }
+.motion-intro__meta > span:first-child { color:#fff; }
+.motion-stage { position:relative; isolation:isolate; aspect-ratio:16/9; overflow:hidden; border:1px solid #ffffff24; border-radius:18px; background:#141414; }
+.motion-stage video { display:block; width:100%; height:100%; object-fit:contain; background:#101010; }
+.motion-play { position:absolute; inset:0; display:flex; align-items:center; justify-content:start; gap:16px; width:100%; padding:28px; border:0; background:linear-gradient(0deg,#0005,transparent 45%); color:#fff; cursor:pointer; font:600 16px/1.4 'Rajdhani',sans-serif; }
+.motion-play__icon { display:grid; place-items:center; width:88px; height:88px; padding-left:5px; border:1px solid #ffffff70; border-radius:50%; background:#0a0a0acc; box-shadow:0 10px 50px #0004; transition:transform .2s,background .2s; }
+.motion-play__icon svg { width:28px; height:28px; }
+.motion-play:hover .motion-play__icon { transform:scale(1.07); background:#f3500f; }
+.motion-play__label { align-self:center; padding:7px 15px; border-radius:20px; background:#000b; font-size:14px; letter-spacing:.04em; }
+.motion-play[hidden] { display:none; }
+.motion-sound { position:absolute; top:16px; right:16px; z-index:2; min-height:40px; padding:8px 16px; border:1px solid #ffffff50; border-radius:24px; background:#080808d9; color:#fff; font:600 14px/1.3 'Rajdhani',sans-serif; cursor:pointer; }
+.motion-sound[hidden] { display:none; }
+.motion-status { margin-top:12px !important; color:#ffbb95; font-size:16px; }
+.motion-status[hidden] { display:none; }
+.motion-player-caption { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:16px 2px 40px; color:#999; font-size:14px; }
+.motion-player-caption > a { min-height:36px; display:inline-flex; align-items:center; gap:8px; }
+.motion-about { display:grid; grid-template-columns:1fr 1fr; gap:56px; padding:36px 0 60px; border-top:1px solid #303030; }
+.motion-about h2 { font-size:clamp(28px,3.3vw,46px); line-height:1.1; font-weight:500; letter-spacing:-.025em; }
+.motion-about p { color:#aaa; max-width:480px; font-size:20px; }
+.motion-about a { display:inline-flex; align-items:center; gap:10px; min-height:44px; margin-top:18px; font-size:16px; color:#ddd; }
+.motion-frames { padding:12px 0 56px; }
+.motion-section-title { display:flex; justify-content:space-between; align-items:center; gap:20px; margin-bottom:20px; }
+.motion-section-title h2 { font-size:16px; font-weight:500; }
+.motion-section-title > span { font-size:12px; color:#888; text-transform:uppercase; letter-spacing:.1em; }
+.motion-frame-grid { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.motion-frame-grid img { display:block; width:100%; height:auto; border:1px solid #ffffff1a; border-radius:12px; }
+.motion-frame-grid figcaption { padding:12px 2px; color:#888; font-size:14px; }
+.motion-next { display:block; padding:32px 0; border-top:1px solid #303030; border-bottom:1px solid #303030; }
+.motion-next > span { display:block; margin-bottom:12px; font-size:12px; color:#888; text-transform:uppercase; letter-spacing:.13em; }
+.motion-next strong { display:flex; justify-content:space-between; align-items:center; gap:24px; font-size:clamp(30px,4.8vw,64px); line-height:1.05; font-weight:500; letter-spacing:-.025em; }
+.motion-next strong span { color:#f3500f; }
+.motion-credit { padding:24px 0 48px; color:#888; font-size:13px; }
+.motion-footer { padding-block:36px 80px; gap:40px; }
+.motion-footer .motion-kicker { margin-bottom:16px; }
+.motion-footer h2 { font-size:clamp(28px,4vw,52px); font-weight:500; letter-spacing:-.02em; line-height:1.05; }
+@media (max-width:1000px) {
+ .sp-container { width:calc(100% - 40px); }
+ .motion-intro { padding-block:48px 30px; }
+ .motion-stage { border-radius:12px; }
+ .motion-about { gap:32px; }
+ .motion-play__icon { width:72px; height:72px; }
+}
+@media (max-width:650px) {
+ .sp-container { width:calc(100% - 24px); }
+ .motion-intro { flex-direction:column; align-items:start; gap:20px; padding-block:40px 26px; }
+ .motion-intro__meta { flex-direction:row; align-items:center; gap:16px; text-align:left; font-size:14px; }
+ .motion-intro h1 { margin-top:12px; font-size:clamp(44px,12vw,64px); }
+ .motion-stage { border-radius:8px; }
+ .motion-sound { top:10px; right:10px; min-height:36px; padding:7px 12px; font-size:12px; }
+ .motion-play { align-items:end; gap:10px; padding:12px; }
+ .motion-play__icon { width:52px; height:52px; }
+ .motion-play__icon svg { width:22px; height:22px; }
+ .motion-play__label { align-self:end; margin-bottom:12px; font-size:12px; padding:4px 10px; }
+ .motion-player-caption { padding-block:12px 26px; font-size:12px; gap:14px; }
+ .motion-about { grid-template-columns:1fr; gap:18px; padding-block:28px 32px; }
+ .motion-about p { font-size:18px; }
+ .motion-frames { padding:8px 0 32px; }
+ .motion-frame-grid { grid-template-columns:1fr; gap:14px; }
+ .motion-frame-grid img { border-radius:8px; }
+ .motion-frame-grid figcaption { font-size:12px; }
+ .motion-next { padding-block:26px; }
+ .motion-credit { padding-bottom:24px; }
+ .motion-footer { flex-direction:column; align-items:start; padding-block:24px 120px; }
+}
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } .motion-play__icon { transition:none; } }

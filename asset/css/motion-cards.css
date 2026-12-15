@@ -1,0 +1,6 @@
+.works-item[data-work-category="motion-graphics"] .image { position:relative; }
+.motion-card-video { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; opacity:0; pointer-events:none; }
+.motion-card-video.is-playing { opacity:1; }
+.motion-card-badge { position:absolute; right:18px; top:18px; display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border:1px solid #ffffff50; border-radius:30px; background:#080808d9; color:#fff; font:600 15px/1 'Rajdhani',sans-serif; pointer-events:none; }
+.motion-card-badge svg { display:block; width:14px; height:14px; }
+@media(max-width:650px) { .motion-card-badge { right:12px; top:12px; padding:8px 12px; font-size:13px; } }
