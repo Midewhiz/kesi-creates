@@ -1,0 +1,6 @@
+.indicators .indicators-approach{display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.indicators .indicators-approach .indicators-title{margin-bottom:0}
+.indicators-approach__statement{margin:0;padding-bottom:8px;text-align:right;font-size:clamp(32px,3.6vw,52px);font-weight:400;line-height:1.05;letter-spacing:-.04em}
+.indicators-approach__statement>span{display:block}
+.indicators-approach__arrow{color:var(--primary)}
+@media(max-width:575px){.indicators-approach__statement{font-size:42px}.indicators .indicators-approach{min-height:220px}}
