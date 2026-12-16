@@ -1,0 +1,20 @@
+/* Photographic application studies: preserve each complete reference composition. */
+.pm-hero > button > img { aspect-ratio:auto; object-fit:contain; }
+.pm-type-grid > .pm-photo { min-width:0; }
+.pm-type-grid > .pm-photo img { aspect-ratio:4/5; object-fit:cover; }
+.pm-type-grid > .pm-photo figcaption { font-size:10px; }
+.pm-applications-meta { display:flex; justify-content:space-between; gap:20px; padding:18px 0; margin-bottom:25px; border-top:1px solid #333; color:#aaa; font-size:11px; }
+.pm-application-gallery { display:grid; gap:34px; }
+.pm-application-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; align-items:start; }
+.pm-application-shot { min-width:0; }
+.pm-application-shot > button > img { aspect-ratio:auto; object-fit:contain; }
+.pm-application-gallery .pm-editorial-note { padding:25px 0 0; }
+.pm-credit a { color:#c7c7c7; text-decoration:underline; text-underline-offset:3px; }
+@media(max-width:700px) {
+ .pm-application-grid { grid-template-columns:minmax(0,1fr); gap:25px; }
+ .pm-application-gallery { gap:25px; }
+ .pm-applications-meta { font-size:9px; gap:15px; }
+ .pm-applications-meta > span:last-child { text-align:right; }
+ .pm-type-grid > .pm-photo figcaption { font-size:9px; }
+ .pm-application-gallery .pm-editorial-note { padding-top:20px; }
+}
