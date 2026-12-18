@@ -1,0 +1,69 @@
+/* Keep the artwork and its navigation inside the available screen height. */
+.campaign-page {
+  --cp-screen-gap: clamp(24px, 4svh, 40px);
+  --cp-action-space: 0px;
+  --cp-artwork-height: calc(100svh - var(--cp-screen-gap) - var(--cp-screen-gap) - var(--cp-action-space) - 44px);
+}
+
+.cp-shot button { display:flex; align-items:center; justify-content:center; }
+.cp-shot img {
+  width:auto;
+  height:auto;
+  max-width:100%;
+  max-height:var(--cp-artwork-height);
+  margin-inline:auto;
+  object-fit:contain;
+}
+
+.cp-carousel {
+  display:grid;
+  grid-template-rows:minmax(0, 1fr) auto auto;
+  height:min(860px, calc(100svh - var(--cp-screen-gap) - var(--cp-screen-gap) - var(--cp-action-space)));
+  padding:24px;
+  scroll-margin-top:var(--cp-screen-gap);
+  scroll-margin-bottom:calc(var(--cp-screen-gap) + var(--cp-action-space));
+}
+.cp-carousel__viewport { min-height:0; }
+.cp-slide { display:flex; align-items:center; justify-content:center; height:100%; }
+.cp-slide .cp-shot {
+  display:grid;
+  grid-template-rows:minmax(0, 1fr) auto;
+  width:min(600px, 100%);
+  height:100%;
+  min-height:0;
+}
+.cp-slide .cp-shot button { min-height:0; height:100%; }
+.cp-slide .cp-shot img { width:100%; height:100%; max-height:100%; object-fit:contain; }
+.cp-carousel__controls { padding-top:16px; padding-bottom:4px; }
+.cp-thumbs { padding-top:14px; padding-bottom:4px; }
+
+/* A definite image row also keeps long captions from pushing a modal offscreen. */
+.cp-viewer[open] {
+  display:grid;
+  grid-template-rows:auto minmax(0, 1fr) auto;
+  gap:12px;
+  height:calc(100dvh - var(--cp-screen-gap) - var(--cp-screen-gap));
+  max-height:none;
+  margin:auto;
+}
+.cp-viewer__toolbar { margin-bottom:0; }
+.cp-viewer > img { width:100%; height:100%; min-height:0; max-height:100%; object-fit:contain; }
+.cp-viewer > p { margin-top:0; max-height:4.2em; overflow:auto; }
+
+@media(max-width:1279px), (max-height:620px) {
+  .campaign-page { --cp-action-space:calc(92px + env(safe-area-inset-bottom, 0px)); }
+}
+@media(max-width:650px) {
+  .cp-carousel { padding:16px 8px; }
+}
+@media(max-height:620px) {
+  .cp-carousel { padding:12px; }
+  .cp-slide { padding-bottom:6px; }
+  .cp-carousel__controls { padding:8px 4px 0; }
+  .cp-carousel__buttons button { width:36px; height:36px; }
+  .cp-thumbs { padding-top:8px; }
+  .cp-thumbs button { flex-basis:36px; }
+}
+@media(max-height:540px) {
+  .cp-thumbs { display:none; }
+}

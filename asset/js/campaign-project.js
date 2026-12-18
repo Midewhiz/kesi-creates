@@ -17,7 +17,17 @@
       position.textContent = `${String(index + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
       choices.forEach((button, i) => button.setAttribute('aria-pressed', String(i === index)));
     };
-    const go = target => viewport.scrollTo({left: Math.max(0, Math.min(slides.length - 1, target)) * viewport.clientWidth, behavior: reduced.matches ? 'instant' : 'smooth'});
+    const go = target => {
+      const behavior = reduced.matches ? 'instant' : 'smooth';
+      viewport.scrollTo({left: Math.max(0, Math.min(slides.length - 1, target)) * viewport.clientWidth, behavior});
+      const bounds = root.getBoundingClientRect();
+      const style = getComputedStyle(root);
+      const topGap = parseFloat(style.scrollMarginTop) || 24;
+      const bottomGap = parseFloat(style.scrollMarginBottom) || 24;
+      if (bounds.top < topGap || bounds.bottom > innerHeight - bottomGap) {
+        window.scrollBy({top: bounds.top - topGap, behavior});
+      }
+    };
     previous.addEventListener('click', () => go(index - 1));
     next.addEventListener('click', () => go(index + 1));
     choices.forEach((button, i) => button.addEventListener('click', () => go(i)));
