@@ -1,0 +1,6 @@
+#works .works-item .campaign-cover{display:flex;align-items:center;justify-content:center;gap:0;overflow:hidden;min-height:380px;padding:38px 24px 110px;background:radial-gradient(ellipse at 50% 30%,var(--campaign-glow,#9a4b13),var(--campaign-ground,#24180e))}
+#works .works-item .campaign-cover img{display:block!important;flex:0 0 34%;width:34%;height:auto!important;min-height:0;max-height:none;object-fit:contain!important;border-radius:2px;box-shadow:0 14px 34px #0005;transform:none}
+#works .works-item .campaign-cover img:first-child{transform:rotate(-8deg) translateX(9%)}
+#works .works-item .campaign-cover img:nth-child(2){transform:translateY(-5%);z-index:1}
+#works .works-item .campaign-cover img:nth-child(3){transform:rotate(8deg) translateX(-9%)}
+@media(max-width:767px){#works .works-item .campaign-cover{min-height:330px;padding:24px 10px 115px}}
