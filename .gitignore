@@ -13,3 +13,7 @@ tmp/
 Thumbs.db
 desktop.ini
 *.log
+
+# Local application preparation and image audit
+/APPLICATION_NOTES.md
+/PRINT_IMAGE_OPTIMIZATION.json

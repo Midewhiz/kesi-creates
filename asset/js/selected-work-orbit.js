@@ -15,7 +15,7 @@
   const instruction = board.querySelector('[data-orbit-instruction]');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const compact = matchMedia('(max-width:767px)');
-  let mode = reduced.matches ? 'grid' : 'orbit';
+  let mode = reduced.matches || board.dataset.workDefault === 'grid' ? 'grid' : 'orbit';
   let items = [], enabled = false, frame = 0, measureFrame = 0;
   let position = 0, target = 0, active = -1, step = 400, top = 0, radius = 500;
   let touch = null;

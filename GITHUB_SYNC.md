@@ -1,6 +1,9 @@
 # Updating the portfolio on GitHub
 
-Repository: https://github.com/Midewhiz/kesicreates
+Repository: https://github.com/Midewhiz/kesi-creates
+
+This is the job-application duplicate in `kesi2`. The original portfolio remains
+in the sibling `kesi` folder and uses a different repository.
 
 Open a terminal in this website folder. To publish your latest changes:
 
