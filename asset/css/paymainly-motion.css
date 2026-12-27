@@ -1,0 +1,40 @@
+.paymainly-motion { --pm-blue:#60c9ff; }
+.pm-summary { display:grid; grid-template-columns:1.1fr .9fr; align-items:start; gap:64px; padding:0 0 40px; }
+.pm-summary>p { max-width:620px; color:#aaa; font-size:20px; line-height:1.55; }
+.pm-summary dl { display:grid; grid-template-columns:1fr 1fr; gap:24px; }
+.pm-summary dt { color:#888; font-size:11px; letter-spacing:.1em; text-transform:uppercase; }
+.pm-summary dd { color:#ddd; font-size:15px; margin-top:8px; }
+.pm-index { display:flex; flex-wrap:wrap; gap:9px; padding-bottom:44px; }
+.pm-index a { border:1px solid #ffffff2b; border-radius:999px; padding:9px 16px; color:#bbb; font-size:14px; }
+.pm-index a:hover { color:#fff; border-color:#f3500f; }
+.pm-film { scroll-margin-top:28px; }
+.pm-film-heading { display:flex; align-items:end; justify-content:space-between; gap:32px; margin-bottom:26px; }
+.pm-film-heading h2,.pm-product h2 { margin:12px 0 16px; font-size:clamp(27px,3.4vw,44px); line-height:1.08; font-weight:500; letter-spacing:-.025em; }
+.pm-film-heading>p { max-width:390px; color:#999; font-size:17px; }
+.pm-player-stage { width:100%; min-width:0; max-width:100%; max-height:calc(100svh - 145px); aspect-ratio:var(--film-aspect,16/9); }
+.pm-player-stage .pm-play { inset:50% auto auto 50%; transform:translate(-50%,-50%); width:auto; padding:12px; justify-content:center; flex-direction:column; gap:10px; border-radius:20px; background:#0003; }
+.pm-play .motion-play__icon { width:68px; height:68px; }
+.pm-play .motion-play__label { align-self:center; white-space:nowrap; margin:0; }
+.pm-video-controls { display:flex; align-items:center; justify-content:space-between; gap:16px; flex-wrap:wrap; padding:15px 2px 22px; }
+.pm-quality { display:flex; align-items:center; gap:12px; }
+.pm-quality>label,.pm-video-controls>span { color:#999; font-size:13px; }
+.pm-quality select { border:1px solid #ffffff35; border-radius:9px; padding:9px 28px 9px 10px; color:#ddd; background:#171717; font:inherit; font-size:14px; max-width:100%; }
+.pm-quality select:focus-visible { outline:2px solid #fb8f10; outline-offset:4px; }
+.pm-video-controls>a { color:#aaa; min-height:36px; display:inline-flex; align-items:center; font-size:14px; }
+.pm-data-note { color:#888; font-size:13px; padding-bottom:38px; }
+.pm-product-grid { display:grid; grid-template-columns:1fr 1fr; gap:48px; padding:48px 0; border-top:1px solid #303030; }
+.pm-product { min-width:0; scroll-margin-top:26px; }
+.pm-product h2 { font-size:32px; }
+.pm-product>p:not(.motion-kicker) { color:#999; font-size:17px; min-height:54px; margin-bottom:28px; }
+.pm-product .pm-player-stage { width:min(100%,350px,calc((100svh - 140px)*.5625)); margin-inline:auto; }
+.pm-product .pm-video-controls { justify-content:center; gap:8px 18px; }
+.pm-product .pm-quality label { display:none; }
+.pm-signature { padding:48px 0; border-top:1px solid #303030; }
+.pm-signature .pm-player-stage { aspect-ratio:4/1; }
+.pm-signature .pm-play { flex-direction:row; background:#0009; padding:8px 14px; }
+.pm-signature .pm-play .motion-play__icon { width:48px; height:48px; }
+.pm-brand-link { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:22px; padding:28px 0 46px; border-top:1px solid #303030; }
+.pm-brand-link p { color:#aaa; font-size:19px; }
+.pm-brand-link a { color:#60c9ff; font-size:18px; }
+@media(max-width:850px) { .pm-summary { gap:30px; }.pm-product-grid { gap:24px; }.pm-film-heading { align-items:start; flex-direction:column; gap:0; } }
+@media(max-width:650px) { .pm-summary { grid-template-columns:1fr; gap:26px; padding-bottom:26px; }.pm-summary>p { font-size:18px; }.pm-summary dl { gap:22px; }.pm-index { padding-bottom:32px; gap:7px; }.pm-index a { font-size:12px; padding:8px 12px; }.pm-film-heading h2 { font-size:31px; }.pm-film-heading>p { font-size:17px; }.pm-product-grid { grid-template-columns:1fr; padding-block:32px; gap:44px; }.pm-product h2 { font-size:29px; }.pm-product>p:not(.motion-kicker) { min-height:0; margin-bottom:22px; }.pm-play .motion-play__icon { width:50px; height:50px; }.pm-player-stage { max-height:calc(100svh - 145px); }.pm-signature { padding-block:32px; }.pm-signature .pm-player-stage { min-height:150px; }.pm-signature .pm-play { padding:6px 10px; }.pm-signature .pm-play .motion-play__icon { width:36px; height:36px; }.pm-signature .motion-play__icon svg { width:18px; height:18px; }.pm-signature .motion-play__label { font-size:11px; }.pm-quality>label { font-size:12px; }.pm-data-note { padding-bottom:26px; } }
